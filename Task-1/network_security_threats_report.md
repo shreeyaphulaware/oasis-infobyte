@@ -20,9 +20,13 @@ These devices are often part of a group of the internet connected devices contro
 
 ## *How the attack works*
 1. The attacker identifies a target,such as a website or server.
+   
 2.In a DoS attack,one source sends excessive requests or traffic to the target.
+
 3.In DDoS attack, multiple compromised devices send traffic simultaneously.
+
 4.The targets bandwidth,processing capacity, or network resources become exhausted.
+
 5.Legitimate users experience slow connections, service interriptions, or complete unavailability.
 
  ## *2.2 Real-world example:Dyn DNS attack (2016)
@@ -187,10 +191,41 @@ Configure systems and network devices to use reputable DNS resolvers.
 
 Regularly update DNS server software,routers and network devices.
 
-## *Comparison of Common Network Security Threats*
+## *6. Comparison of Common Network Security Threats*
 
+| Threats | Attack Vector | Who is at risk? | Difficulty to Execute |Ease of Mitigation |
+|----------|--------------|----------       |----------             |----------         |
+| DoS/DDoS | Excessive traffic,botnets,protocol exploitation |Websites,businesses,servers,online services. | High for large scale attacks.   | Moderate           |
+| MITM   | ARP poisoning,route Wi-Fi,malicious proxies,DNS manipulation | Individuals,businesses,public Wi-Fi users | Moderate |Moderate   |
+| IP Spoofing | Forged source IP addresses in network packets | Networks,servers,organizations,internet users  | Low to Moderate              | Moderate           |
+| DNS Poisoning  | Forged DNS responses,cache manipulation,DNS compromise | Website visitors,businesses,DNS infrastructure          | Moderate to High              | Moderate to Difficult          |
 
+## *7. Conclusion:Three Key Takeaways for Network Administrators*
+Network administrators play an important role in protecting organizational networks against evolving cyber threats.The following three practices are essential:
 
+1.Implement proactive network security controls
+
+Deploy firewalls,intrusion detection and prevention systems,secure DNS configuations,encryption and anti-spoofing measures to reduce the attack surfacce.
+
+2.Continuously monitor network traffic
+
+Monitor network activity,analyze unusual traffic patterns,review system logs and investigate suspicious connections.
+
+3.Maintain regular updates and incident response preparedness
+
+Keep network devices,operating systems and security software updated.
+
+Ultimately,efective network security requires a combination of preventive controls,continuous monitoring,timely updates,and well prepared incident response procedures.
+
+## *8. References*
+
+1. [MITRE ATT&CK – Network Denial of Service](https://attack.mitre.org/techniques/T1498/)
+
+2. [CISA – Understanding DDoS Attacks](https://www.cisa.gov/resources-tools/resources/understanding-and-responding-distributed-denial-service-attacks)
+
+3. [NIST – Secure DNS Deployment Guide](https://csrc.nist.gov/pubs/sp/800/81/r3/final)
+
+4. [GitHub – DDoS Incident Report (2018)](https://github.blog/news-insights/company-news/ddos-incident-report/)
 
        
 
