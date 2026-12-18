@@ -1,4 +1,4 @@
-# *TASK 5 · Research Report: Social Engineering Attacks*
+# *TASK 5 - Research Report: Social Engineering Attacks*
 
 ## *Introduction*
 Social engineering is a form of cyberattack in which attackers manipulate individuals into revealing sensitive information, downloading malicious software, transferring money or granting unauthorized access.
@@ -18,4 +18,16 @@ Phishing is a social engineering technique in which attackers send fraudulent em
 
 Common targets include:
 
-- Login 
+- Login credentials and passwods
+- Banking and credit card information
+- Personal identification details
+- Company confidential information
+
+## *2.2 Types of Phishing*
+
+| Type     | Description |
+|----------|----------|
+| Spear Phishing | A targeted phishing attack designed for a specific person or organizations using personalized information   |
+|  Whaling   | A phishing attack targeting senior executives, CEO's, CFO's or other high level employees    |
+| Vishing    | Voice phishing in which attackers use phone calls to trick victims into revealing confidential information    |
+| Smishing    | SMS phishing in which fraudulent text messages contain malicious links or requests for sensitive information  |
